@@ -1,0 +1,86 @@
+# August 27, 2020 - Initial meeting
+## Next steps
+
+* (stef) invite to next meeting
+* (stef) add everyone to google drive + slack
+* (max) get folks access to github instance
+* (greg) put notes in github wiki
+* (max) put lit search in the google drive (tech, models, etc.)
+* (allison) docs and QA / QC for existing use case
+* (george, rupert, george) bull pen of people in make good collective
+### Next meeting
+* QA / QC - deep dive
+
+
+## Mission + goals
+
+* Open-source designs so anyone can 3D print + use them themselves
+* Gap analysis: For-profit companies have high margins but the capabilities to build those same items are making those items accessible.  ACCESSIBILITY.
+
+### Distributed Manufacturing + Train the Trainer model - can those same disabled people be the ones to do this work (distributed manufacturers). Similar to the Enable model. One of the manufacturers could also be this group at U of M.  So then people can both:
+* Build it themselves if they have access to the 3D printer
+* Buy it locally from a manufacturing partner
+* Examples + places to learn from this model
+  * https://gitlab.com/gosh-community/open-science-hardware-collective/project-management-stuff/-/boards/1518373
+  * https://forum.openhardware.science/
+  * Habitat for humanity
+  * Look at traditional distribution models
+  * Quality trademark + traceability information
+
+There is long-term interest from the team itself - not a one-off project!!!  Long term
+* Upper arm prosthetics
+* Improving the designs
+* Other prosthetics
+
+### Market
+* Risk analysis, possibility to get designed as a device
+* Telling the user the risks
+* Understanding the total risks
+* Understanding the legal risks
+* DFMEA, EULA
+
+## Organizational + legal
+
+QA / QC, design version control over space and time
+They can’t ‘sell’ their product because of their status through U of M and don’t have license to do so.
+
+Organizational structure - what structure should we use?
+* To start you can work as a fiscal sponsorship.  Fiscal sponsor options
+  * A2Geeks: mckartha@gmail.com, rdburns@gmail.com, thea.augustina@gmail.com
+  * Rotary: (Rupert’s wife?)
+
+Is it possible to get it covered by insurance?  How would that work?
+
+Applicable standards (not directly discussed, but just for reference)
+* IEC/EN 60601-1, 60601-1-2, 60601-6
+* ISO 14971
+* IEC 62304
+
+Partnerships
+Rotary club, local maker spaces, as example to facilitate both identifying needed kids, as well as a financial transfer which doesn’t cause issues with 
+
+Technical
+QA / QC, design version control over space and time
+Working with exiii - HACKberry http://exiii-hackberry.com/
+
+Scanner for getting model for silverhand arm
+
+How to distribute technical work
+* Lit search for prof’s who can do it.
+
+## Funding Model
+
+How to generate revenue + cover the cost of those who need it.  ← Using a fiscal sponsor will help this because they you can charge directly + distribute funds
+
+“Literature search” what other projects are out there.
+ Also other distributed manufacturing models. Who does this?
+Maintenance and repair.
+
+Best manufacturing practices
+* George can connect you to www.Baru.com 
+
+EMG sensors
+
+
+
+# September 3, 2020 - QA/QC
