@@ -85,6 +85,11 @@ EMG sensors
 
 # September 3, 2020 - QA/QC
 
+## Tasks
+* George: Talk to ISO folks
+* Greg: Prepare standards
+* Team Leads: Develop onboarding procedures 
+
 ## Walkthrough of Documentation
 Working with others abroad/remotely
 * Professor in China
@@ -99,6 +104,7 @@ Working with others abroad/remotely
   * Develop with batch creation in mind; don't want to constantly click "next"
 
 We'll want to deviate from Instructables style to avoid overhead and control quality.
+* Start with index-card style or use a mural
 
 Instead of going through IEC and ISO, potentially go through DIN manufacturing standards.
 * Chiu, Greg
@@ -111,3 +117,6 @@ Manufacturing will be tackling QA/QC for much of the year
 * Develop onboarding procedure for skill development; this would be a perfect time to do so with incoming folks
   * Skill verification and who's signing people off
   * Always consider distributed manufacturing for this as well
+
+Standards galore
+* Resume gold to have an ISO standard
