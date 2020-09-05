@@ -109,3 +109,4 @@ Steps to take throughout the process
 
 Manufacturing will be tackling QA/QC for much of the year
 * Develop onboarding procedure for skill development; this would be a perfect time to do so with incoming folks
+  * Skill verification and who's signing people off
