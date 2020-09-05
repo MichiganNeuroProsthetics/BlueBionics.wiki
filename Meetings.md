@@ -130,35 +130,48 @@ Consider LiFeP: slightly heavier and less energy dense, but far more safe
 
 ## BlueTooth possibilities
 
-motor speed for bluetooth; research purposes; database of data collected from users - when using, battery levels at time, and how often, an arm counter (people like stats, and it helps for guiding for therapists);
+* Remote software updates
+* Remote ervice (esp good for covid) - testing and all that 
+* Set motor speed
+* Integrate with Google Dot and Amazon Echo (Alexa)
+* Keymap movements to specific outputs - this need not be hardwired
+* Research purposes / data
+  * Interesting to user and useful for therapists
+  * Aggregate data into a database from users
+    * Times of day used
+    * Battery levels at given times
+    * How often used
+    * Arm flex counter
+    * Modes most often used, number of times switched between modes
 
-RGB lighting that you could control via BlueTooth
 
-Photoresistors for determining daylight
+## Personalization
+RGB lighting that you could control via BlueTooth.
+Photoresistors for determining daylight to turn it on (with the option to manually turn it on/off)
 
-tony stark circle of white lights to light up if someone comes near them - can basically be a flashlight; work with google or alexa
+(potentially) Tony-Stark-based circle of white lights to light up if someone comes near them - can basically be a flashlight
 
-embed a phone or have a slot for it - non-BlueTooth
+Embed a phone or have a slot for it
 
-arm has phone charger - if we get a USB-C port, we could charge the arm or charge a phone with the arm
+Potentially include a phone charging port - if we get a USB-C port, we could also charge the arm 
 
-Bluetooth - remote software updates, service (esp good for covid) - testing and all that, 
+Built-in fan or coolant system to prevent the arm from overheating
+
+Fingertip pen or skewer for peeling
+
 
 spi port, ws 2812 for rgb lighting - just setting aside the hardware, same for bluetooth
 
-
+### Mathematical CAD that allows for inorganic shapes more easily
 http://www.openscad.org/ - very handy for simple modifications; can import stl files
-
 
 Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes
 
-Haptic feedback - pressure and temperature along with how hard they're flexing and how much they're putting pressure on something;
-* Don't want to over-vibrate to create phantom vibration
-
-make their arm a lightsaber - use phone to make sound
-
-built-in fan
-
-fingertip pen
-
-if bluetooth, make it an hid device so it can be a video game controller so you can keymap
+### Haptic Feedback
+Types of sensory feedback
+* Pressure
+* Temperature
+* Input for flexing
+* Touch/pressure
+  * To be utmost useful, would need analog input for flexing, but not necessary
+Don't want to over-vibrate to create phantom vibration
