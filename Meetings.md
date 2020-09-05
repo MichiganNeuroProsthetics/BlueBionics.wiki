@@ -99,3 +99,5 @@ Working with others abroad/remotely
   * Develop with batch creation in mind; don't want to constantly click "next"
 
 We'll want to deviate from Instructables style to avoid overhead and control quality.
+
+Instead of going through IEC and ISO, potentially go through DIN manufacturing standards
