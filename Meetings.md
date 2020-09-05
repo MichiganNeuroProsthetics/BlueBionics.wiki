@@ -120,3 +120,10 @@ Manufacturing will be tackling QA/QC for much of the year
 
 Standards galore
 * Resume gold to have an ISO standard
+
+## Electronics safety
+Consider LiFeP: slightly heavier and less energy dense, but far more safe
+* Less memory effect in LiFeP
+* Protect against overcharging and have protection on the charger and the battery itself; have the chip on our own board to not rely on protection circuitry
+  * This allows us to look at the amps themselves; could use Coulomb counter
+  * USB-C 5v charging for now, but in future add additional control and move toward 100W charging power
