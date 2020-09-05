@@ -83,7 +83,7 @@ EMG sensors
 
 
 
-# September 3, 2020 - QA/QC
+# September 5, 2020 - QA/QC
 
 ## Tasks
 * George: Talk to ISO folks
@@ -118,8 +118,14 @@ Manufacturing will be tackling QA/QC for much of the year
   * Skill verification and who's signing people off
   * Always consider distributed manufacturing for this as well
 
+# September 5, 2020 - Electronic safety and customization
 Standards galore
 * Resume gold to have an ISO standard
+
+### Mathematical CAD that allows for inorganic shapes more easily
+http://www.openscad.org/ - very handy for simple modifications; can import stl files
+
+Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes
 
 ## Electronics safety
 Consider LiFeP: slightly heavier and less energy dense, but far more safe
@@ -157,15 +163,9 @@ Potentially include a phone charging port - if we get a USB-C port, we could als
 
 Built-in fan or coolant system to prevent the arm from overheating
 
-Fingertip pen or skewer for peeling
-
+Fingertip pen or skewer for peeling - custom tools under each fingertip
 
 spi port, ws 2812 for rgb lighting - just setting aside the hardware, same for bluetooth
-
-### Mathematical CAD that allows for inorganic shapes more easily
-http://www.openscad.org/ - very handy for simple modifications; can import stl files
-
-Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes
 
 ### Haptic Feedback
 Types of sensory feedback
