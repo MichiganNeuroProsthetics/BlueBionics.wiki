@@ -128,7 +128,7 @@ Consider LiFeP: slightly heavier and less energy dense, but far more safe
   * This allows us to look at the amps themselves; could use Coulomb counter
   * USB-C 5v charging for now, but in future add additional control and move toward 100W charging power
 
-### Beware of the mess below
+## BlueTooth possibilities
 
 motor speed for bluetooth; research purposes; database of data collected from users - when using, battery levels at time, and how often, an arm counter (people like stats, and it helps for guiding for therapists);
 
@@ -138,7 +138,7 @@ Photoresistors for determining daylight
 
 tony stark circle of white lights to light up if someone comes near them - can basically be a flashlight; work with google or alexa
 
-embed a phone?
+embed a phone or have a slot for it - non-BlueTooth
 
 arm has phone charger - if we get a USB-C port, we could charge the arm or charge a phone with the arm
 
@@ -150,9 +150,10 @@ spi port, ws 2812 for rgb lighting - just setting aside the hardware, same for b
 http://www.openscad.org/ - very handy for simple modifications; can import stl files
 
 
-orientation switch so that when their arm is down, if they flex they change modes
+Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes
 
-haptic feedback - pressure and temperature along with how hard they're flexing and how much they're putting pressure on something
+Haptic feedback - pressure and temperature along with how hard they're flexing and how much they're putting pressure on something;
+* Don't want to over-vibrate to create phantom vibration
 
 make their arm a lightsaber - use phone to make sound
 
