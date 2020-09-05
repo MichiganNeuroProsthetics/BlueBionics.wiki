@@ -95,4 +95,7 @@ Working with others abroad/remotely
   * To accomplish this, http://gitbuilding.io/syntax
   * SurveyStack
     * Can add JavaScript and customize as we'd like
-* 
+* Manufacturer vs User creation
+  * Develop with batch creation in mind; don't want to constantly click "next"
+
+We'll want to deviate from Instructables style to avoid overhead and control quality.
