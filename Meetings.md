@@ -94,4 +94,5 @@ Working with others abroad/remotely
 * Model after Dozuki
   * To accomplish this, http://gitbuilding.io/syntax
   * SurveyStack
+    * Can add JavaScript and customize as we'd like
 * 
