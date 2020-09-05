@@ -84,3 +84,10 @@ EMG sensors
 
 
 # September 3, 2020 - QA/QC
+
+## Walkthrough of Documentation
+Working with others abroad/remotely
+* Professor in China
+  * Components came with images and a BOM in the form of a list of links
+
+## 
