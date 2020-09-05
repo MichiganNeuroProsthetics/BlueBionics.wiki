@@ -1,4 +1,4 @@
-# August 27, 2020 - Initial meeting
+ # August 27, 2020 - Initial meeting
 ## Next steps
 
 * (stef) invite to next meeting
@@ -90,4 +90,8 @@ Working with others abroad/remotely
 * Professor in China
   * Components came with images and a BOM in the form of a list of links
 
-## 
+## General QA/QC
+* Model after Dozuki
+  * To accomplish this, http://gitbuilding.io/syntax
+  * SurveyStack
+* 
