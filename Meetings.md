@@ -100,4 +100,12 @@ Working with others abroad/remotely
 
 We'll want to deviate from Instructables style to avoid overhead and control quality.
 
-Instead of going through IEC and ISO, potentially go through DIN manufacturing standards
+Instead of going through IEC and ISO, potentially go through DIN manufacturing standards.
+* Chiu, Greg
+
+Steps to take throughout the process
+* Ex: Prusa spends 25% of time on QC on incoming parts.
+* Arduino outputs to check for every build, tests/routines to go through.
+
+Manufacturing will be tackling QA/QC for much of the year
+* Develop onboarding procedure for skill development; this would be a perfect time to do so with incoming folks
