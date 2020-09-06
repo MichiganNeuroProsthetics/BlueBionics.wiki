@@ -118,14 +118,14 @@ Manufacturing will be tackling QA/QC for much of the year
   * Skill verification and who's signing people off
   * Always consider distributed manufacturing for this as well
 
-# September 5, 2020 - Electronic safety and customization
 Standards galore
 * Resume gold to have an ISO standard
 
+# September 5, 2020 - Electronic safety and customization
+Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes.
+
 ### Mathematical CAD that allows for inorganic shapes more easily
 http://www.openscad.org/ - very handy for simple modifications; can import stl files
-
-Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes
 
 ## Electronics safety
 Consider LiFeP: slightly heavier and less energy dense, but far more safe
