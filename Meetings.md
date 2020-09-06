@@ -125,10 +125,10 @@ Standards galore
 Potential alternate method for changing modes: orientation switch so that when their arm is down, if they flex, they change modes.
 
 ### Mathematical CAD that allows for inorganic shapes more easily
-http://www.openscad.org/ - very handy for simple modifications; can import stl files
+http://www.openscad.org/ - very handy for simple modifications; can import STL files
 
 ## Electronics safety
-Consider LiFeP: slightly heavier and less energy dense, but far more safe
+Consider LiFeP: slightly heavier and less energy-dense, but far safer
 * Less memory effect in LiFeP
 * Protect against overcharging and have protection on the charger and the battery itself; have the chip on our own board to not rely on protection circuitry
   * This allows us to look at the amps themselves; could use Coulomb counter
@@ -137,7 +137,7 @@ Consider LiFeP: slightly heavier and less energy dense, but far more safe
 ## BlueTooth possibilities
 
 * Remote software updates
-* Remote ervice (esp good for covid) - testing and all that 
+* Remote service (esp good for covid) - testing and all that 
 * Set motor speed
 * Integrate with Google Dot and Amazon Echo (Alexa)
 * Keymap movements to specific outputs - this need not be hardwired
@@ -152,7 +152,7 @@ Consider LiFeP: slightly heavier and less energy dense, but far more safe
 
 
 ## Personalization
-RGB lighting that you could control via BlueTooth.
+RGB or EL lighting that you could control via controller (or BlueTooth).
 Photoresistors for determining daylight to turn it on (with the option to manually turn it on/off)
 
 (potentially) Tony-Stark-based circle of white lights to light up if someone comes near them - can basically be a flashlight
@@ -165,7 +165,7 @@ Built-in fan or coolant system to prevent the arm from overheating
 
 Fingertip pen or skewer for peeling - custom tools under each fingertip
 
-spi port, ws 2812 for rgb lighting - just setting aside the hardware, same for bluetooth
+spi port, ws 2812 for RGB lighting - just setting aside the hardware, same for bluetooth
 
 ### Haptic Feedback
 Types of sensory feedback
