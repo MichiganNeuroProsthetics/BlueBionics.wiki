@@ -134,7 +134,7 @@ Consider LiFeP: slightly heavier and less energy-dense, but far safer
   * This allows us to look at the amps themselves; could use Coulomb counter
   * USB-C 5v charging for now, but in future add additional control and move toward 100W charging power
 
-## BlueTooth possibilities
+## Bluetooth possibilities
 
 * Remote software updates
 * Remote service (esp good for covid) - testing and all that 
@@ -152,7 +152,7 @@ Consider LiFeP: slightly heavier and less energy-dense, but far safer
 
 
 ## Personalization
-RGB or EL lighting that you could control via controller (or BlueTooth).
+RGB or EL lighting that you could control via controller (or Bluetooth).
 Photoresistors for determining daylight to turn it on (with the option to manually turn it on/off)
 
 (potentially) Tony-Stark-based circle of white lights to light up if someone comes near them - can basically be a flashlight
@@ -165,7 +165,7 @@ Built-in fan or coolant system to prevent the arm from overheating
 
 Fingertip pen or skewer for peeling - custom tools under each fingertip
 
-spi port, ws 2812 for RGB lighting - just setting aside the hardware, same for bluetooth
+spi port, ws 2812 for RGB lighting - just setting aside the hardware, same for Bluetooth
 
 ### Haptic Feedback
 Types of sensory feedback
