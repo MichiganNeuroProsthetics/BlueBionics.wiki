@@ -180,8 +180,16 @@ Don't want to over-vibrate to create phantom vibration
 ## Mechanical stress testing
 * Analyze energy of torque from motor vs energy from fingers
 
-
 Set weight limit and specifically what we want and why
+
+Look into other materials further to determine if we can get something lighter while being
+* Widely available (if we intend to maintain DIY approach)
+  * If not widely available, find alternative that is still structurally sound given the changes we may make
+* Cheap
+* Printable
+  * Again, considering printers at large and our printers available
+* Easy to work with
+* 
 
 # September 19, 2020
 ## Sensors
