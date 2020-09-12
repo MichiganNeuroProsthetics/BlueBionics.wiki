@@ -183,5 +183,6 @@ Don't want to over-vibrate to create phantom vibration
   * Shotgun arm motion
 
 ## Community creations forum
+* General means of enabling this
 
-## 
+## Cyberpunk 2077 Outreach
