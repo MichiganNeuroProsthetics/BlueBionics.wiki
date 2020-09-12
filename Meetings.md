@@ -175,3 +175,13 @@ Types of sensory feedback
 * Touch/pressure
   * To be utmost useful, would need analog input for flexing, but not necessary
 Don't want to over-vibrate to create phantom vibration
+
+# September 12, 2020 - 
+
+## Sensors
+* Potentials for multiple inputs
+  * Shotgun arm motion
+
+## Community creations forum
+
+## 
