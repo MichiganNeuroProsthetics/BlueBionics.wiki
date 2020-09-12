@@ -177,7 +177,13 @@ Types of sensory feedback
 Don't want to over-vibrate to create phantom vibration
 
 # September 12, 2020 - 
+## Mechanical stress testing
+* Analyze energy of torque from motor vs energy from fingers
 
+
+Set weight limit and specifically what we want and why
+
+# September 19, 2020
 ## Sensors
 * Potentials for multiple inputs
   * Shotgun arm motion
