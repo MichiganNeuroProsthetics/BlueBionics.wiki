@@ -182,7 +182,17 @@ Don't want to over-vibrate to create phantom vibration
 * Potentials for multiple inputs
   * Shotgun arm motion
 
+## Additional features
+* RF
+* Bluetooth (covered earlier)
+* Philosophy behind this and potential for havoc (or just kick it down the line)
+
 ## Community creations forum
 * General means of enabling this
 
 ## Cyberpunk 2077 Outreach
+* Scanning the arm
+
+## Mechanical stress testing
+* COMSOL
+* Means of remotely testing out remotely
