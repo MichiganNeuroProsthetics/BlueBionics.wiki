@@ -181,6 +181,7 @@ Don't want to over-vibrate to create phantom vibration
 ## Sensors
 * Potentials for multiple inputs
   * Shotgun arm motion
+  * Radial rotation
 
 ## Additional features
 * RF
