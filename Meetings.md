@@ -212,8 +212,8 @@ Look into other materials further to determine if we can get something lighter w
 * COMSOL
 * Means of remotely testing out remotely
 
-# October 10, 2020: Manufacturing
-## Issues with the existing process itself
+# October 10, 2020: Task Management Overhaul
+## Manufacturing Issues
 * Want to streamline production
   * Epoxying versus mechanical means of locking arm into place
   * Stringing versus gears
