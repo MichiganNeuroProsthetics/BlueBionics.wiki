@@ -214,10 +214,16 @@ Look into other materials further to determine if we can get something lighter w
 
 # October 10, 2020: Manufacturing
 ## Issues with the existing process itself
-* Epoxying
-* Stringing versus Gears
+* Want to streamline production
+  * Epoxying versus mechanical means of locking arm into place
+  * Stringing versus gears
 
 ## High-level task management
-* Create overall document for this; large-scale Gantt chart and vision
+* Create an overall document for this; large-scale Gantt chart with vision and milestone management
+  * To do: Switch over to GitLab
 
 ## Pizza Button
+* Discussion of the design, ordering pizza whenever you press a button
+  * Bluetooth integration
+  * Tactile button design
+  * Outreach to restaurants for sponsorship/partnership
