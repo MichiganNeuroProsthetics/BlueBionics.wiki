@@ -211,3 +211,13 @@ Look into other materials further to determine if we can get something lighter w
 ## Mechanical stress testing
 * COMSOL
 * Means of remotely testing out remotely
+
+# October 10, 2020: Manufacturing
+## Issues with the existing process itself
+* Epoxying
+* Stringing versus Gears
+
+## High-level task management
+* Create overall document for this; large-scale Gantt chart and vision
+
+## Pizza Button
