@@ -228,7 +228,7 @@ Look into other materials further to determine if we can get something lighter w
   * Tactile button design
   * Outreach to restaurants for sponsorship/partnership
 
-# October 14, 2020: Long-term goals
+# October 24, 2020: Long-term goals
 ## Outreach to existing organizations
 * Specific organizations of interest
 * General organizational procedures
