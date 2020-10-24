@@ -227,3 +227,13 @@ Look into other materials further to determine if we can get something lighter w
   * Bluetooth integration
   * Tactile button design
   * Outreach to restaurants for sponsorship/partnership
+
+# October 14, 2020: Long-term goals
+## Outreach to existing organizations
+* Specific organizations of interest
+* General organizational procedures
+* Working with OurSci and meetings
+## Plans to find members to create new ones
+## Updates on distributed manufacturing
+* Production goals and checkpoints
+* Plans as far as organizing with open-source distributed manufacturing
