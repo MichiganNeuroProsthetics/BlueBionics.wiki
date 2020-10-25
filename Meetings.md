@@ -228,12 +228,28 @@ Look into other materials further to determine if we can get something lighter w
   * Tactile button design
   * Outreach to restaurants for sponsorship/partnership
 
-# October 24, 2020: Long-term goals
-## Outreach to existing organizations
-* Specific organizations of interest
-* General organizational procedures
-* Working with OurSci and meetings
-## Plans to find members to create new ones
-## Updates on distributed manufacturing
-* Production goals and checkpoints
-* Plans as far as organizing with open-source distributed manufacturing
+# October 24, 2020: Long-term goals and expansion
+## Distributed manufacturing
+* Working with specific organizations of interest
+  * USC Freehand
+  * MakerHand
+  * Cornell (specific students)
+  * MIT (specific students)
+* Reaching out to individuals to have them follow our documentation and make arms (non-batch scale)
+* Develop regiment of standards for collaboration (expanding CONTRIBUTING.md) 
+* Working with GOSH
+  * Biweekly meetings regarding microscope. Timeline is to be able to expand to other projects by early 2021 (likely near Jan.)
+## Long-term timeline
+* September-October (2020): Finalize PCB and STL documentation for viable two-motor design
+* November-December (2020): Implement Bluetooth module and make appropriate mechanical changes, fixing any additional issues. Reaching out to other organizations to collaborate instead of solely using them as hotspots for design.
+* January-April (2021): Beta testing with at least 25 individuals, further 
+## QA/QC
+* Make tests moving backward, including stress tests on each part. Mechanical to work with manufacturing to accomplish.
+  * Talk with ISAW and create set of failure modes
+  * 
+steps left: STL and pcb documentation. One motor is good to go
+batch documentation
+25 arm goal
+
+
+
