@@ -83,7 +83,7 @@ EMG sensors
 
 
 
-# September 5, 2020 - QA/QC
+# September 5, 2020 - Preliminary QA/QC Discussion
 
 ## Tasks
 * George: Talk to ISO folks
@@ -245,11 +245,83 @@ Look into other materials further to determine if we can get something lighter w
 * January-April (2021): Beta testing with at least 25 individuals, further 
 ## QA/QC
 * Make tests moving backward, including stress tests on each part. Mechanical to work with manufacturing to accomplish.
-  * Talk with ISAW and create set of failure modes
-  * 
-steps left: STL and pcb documentation. One motor is good to go
-batch documentation
-25 arm goal
+* User-centered design
+  * Talk with Yitah and create set of failure modes as a whole group
+    * (Subteam leads) Convert those to exact QA/QC questions for each subteam
+* Current goals before mass production
+  * STL documentation
+    * Finish guide and size chart and upload to GitHub
+  * Finish PCB documentation. One motor is good to go
+* Subsequently, create batch documentation
 
+## Updates
+* Fundraising- Communication 
+  * Building community 
+    * (Kiana) Communicate the long term vision out to the world and engage people in the process without overwhelming the decision making of the process... maybe a series of medium posts, or through reddit... dunno your com. channels.
+      - Talking to other universities
+- Documentation
+   - We can put in documentation now!  
+      - But first...
+         - Which version? 1 motor system - yes it's worth it!
+            - Need mechanical and PCB documentation as noted above
+         - Who's building it?
+            - DIY one person for themselves - that's the MVP
+            - Distributed manufacturing partners (DMPs)
+         - How many at a time for the DMPs?
+            - Distributed manufacturing partners (DMPs)
+- Goals
+   - What is the actual market size... how many could we get out?
+      - 130,000 total in the US, increases throughout the world
+      - Short notice, community scale - 50 - 100 kids could be interested
+   - 2021 is about beta testing, goal is to make 25 units.  Goals for things to learn are:
+      - What are the failure modes?
+      - How well does our distributed manufacturing process work... instructions work, are clear, can be achieved?
+      - What do they want to do that we didn't provide them?
+ - Long term vision
+   - Create a community of developers of prosthetics, manufacturers of prosthetics, with those who need prosthetics in a productive way that produces only high quality outputs for those who needs them.
 
+# November 7, 2020 - QA/QC Outline
+- Chassis:
+  - Part quality
+    - Fit together?
+    - No print errors
+    - Smoothness of surface
+    - Does a part need to be sanded?
+  - Components fit in corresponding holes and locations
+    - Bolts, plugs, electronics
+- Electrical:
+  - Flex/unflex responsiveness
+  - Does LED work
+  - Does Potentiometer work
+  - Does Bluetooth work
+  - Responsiveness voice recognition
+  - Voice recognition, flexing (sensors)
+    - Run tests on at least 3 individuals
+  - How long does the battery last by keeping the system on
+  - How clean are the joints
+  - Specific QA
+    - Soldering inspection and documentation
+    - Assembly of parts within the arm, noting which parts used (serial number)
+- Mechanical
+  - Stress and strain
+    - Can arm pick up x weight
+    - Can arm withstand x weight
+      - Where the weight would be located
+    - Grip force
+- General
+  - Speed test: how fast does it take to go from flex to grasping something
+- Standards
+  - Mark each person who
+    - Printed each piece, and what printer was used
+    - Strung the fingers
+    - Epoxied the arm
+    - Soldered and what they soldered
+    - Placed electronic components in the arm
+    - Passed each test/trial and the success rate, notes for each
+  - Keep track of soldering, printing, and assembly training
 
+- Questions for mentors
+  - How should we document QA/QC? Likely SurveyStack
+  - What are the standard mechanical tests we ought to conduct on each piece rand the arm at large beyond standard compression and grip limits?
+  - Should we switch to sockets/jst connections?
+  - How should we do weight/stress tests?
