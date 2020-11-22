@@ -322,6 +322,25 @@ Look into other materials further to determine if we can get something lighter w
 
 - Questions for mentors
   - How should we document QA/QC? Likely SurveyStack
-  - What are the standard mechanical tests we ought to conduct on each piece rand the arm at large beyond standard compression and grip limits?
-  - Should we switch to sockets/jst connections?
+  - What are the standard mechanical tests we ought to conduct on each piece and the arm at large beyond standard compression and grip limits?
+  - Should we switch to sockets/JST connections?
   - How should we do weight/stress tests?
+
+# November 21, 2020 - Mechanical Testing
+## Overcharging
+- Conduct a test that could result in combustion, intentionally overcharging the device with the lid on and determining whether it can contain the blast.
+  - If it cannot, install an overcharge protection circuit.
+  - Extremely rare, and we make sure to emphasize that the user ought to not use any other charger.
+
+## Wrist improvements
+- Insert dowel rod into the wrist, selecting a size that's widely available
+  - Might include drillbit in requirements to construct so that it adequately fits in the arm
+- Insert metal fastening pins into the knuckles instead of plastic ones.
+  - Might also need drillbit, but that depends on the type of pin selected
+- Increase wrist diameter
+  - Human wrist barely tapers whereas the gauntlet's wrist tapers significantly - unnecessary.
+  - Turning mechanism would be identical. Could also potentially increase thickness.
+## Expansion
+- Reach out to other organizations as equal collaborators since many projects are underway
+  - Unify the efforts and learn from their successes and failures as well as having them learn from our own
+  - This also allows for more agency.
